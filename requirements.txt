@@ -1,0 +1,15 @@
+# API
+fastapi==0.162.5
+uvicorn==0.54.0
+pydantic==2.14.4
+
+# Data processing
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+pyarrow==25.0.1
+
+# Machine learning
+scikit-learn==1.7.2
+joblib==1.6.0
+sentence-transformers==5.1.2

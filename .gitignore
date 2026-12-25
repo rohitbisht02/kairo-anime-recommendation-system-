@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Virtual environments
+.venv/
+.venv-*/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Databases and local data
+*.db
+*.sqlite
+*.sqlite3
+external_audience_data/
+
+# Large model and development artifacts
+models/
+checkpoints/
+savepoints/
+project_analysis/
+experiments/
+backup_before_kairo_implementation/
+
+# Local outputs
+*.log
+discovery_test.json
+
+# Local project inventories and environment backups
+PROJECT_DIRECTORY_TREE.txt
+project_full_inventory.csv
+windows_requirements_backup.txt
+
+# Historical code backups
+*.bak
+*.bak_*
+*_backup_*.py
+*_pre_*.py
+
+# Local project management files
+project_control/
+scripts/
+
+# Frontend starter documentation
+frontend/README.md
